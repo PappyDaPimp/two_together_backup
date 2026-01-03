@@ -1,0 +1,5 @@
+{
+  "name": "Two Together",
+  "description": "A collaborative 2-player puzzle game inspired by the spirit of 'It Takes Two'. Players must work together using shared keyboard controls to solve puzzles and advance through levels, receiving relationship tips along the way.",
+  "requestFramePermissions": []
+}
